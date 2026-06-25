@@ -1,0 +1,28 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    background-color: black;
+}
+h1{
+    color:rgb(205, 0, 0);
+    font-weight: 1000;
+    font-size:8em;
+    margin-bottom: 5px; 
+    
+}
+p{
+    color: white;
+}
+button{
+    cursor:pointer;
+    padding: 10px;
+    font-size: larger;
+    margin: 20px;
+    background: linear-gradient(darkred,rgb(188, 0, 0));
+    box-shadow: 2px 8px 10px rgba(255, 254, 254, 0.3);
+    color: white;
+    border-radius: 10px;
+}
+button:hover{
+    transform: scale(1.1);
+}
